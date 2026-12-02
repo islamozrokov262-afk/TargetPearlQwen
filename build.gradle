@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version "${project.loom_version}"
+    id 'fabric-loom' version "1.14.10" // <-- Исправлено здесь
     id 'maven-publish'
 }
 
@@ -17,7 +17,6 @@ repositories {
 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
-    // Используем Mojang mappings вместо Yarn
     mappings loom.officialMojangMappings()
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
