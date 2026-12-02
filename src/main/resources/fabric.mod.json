@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "smartpearl",
+  "version": "${version}",
+  "name": "Smart Target Pearl",
+  "description": "Target Pearl for 1.21.11 with GrimAC bypass.",
+  "authors": ["IslamOzrokov"],
+  "contact": {
+    "homepage": "https://github.com/islamoazrokov"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.smartpearl.SmartPearlMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
